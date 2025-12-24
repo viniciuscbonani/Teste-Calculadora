@@ -3,7 +3,7 @@
 int main(){
     int i;
     do{
-        printf("Escolha:\n0 - Sair\n1 - Soma\n");
+        printf("Escolha:\n0 - Sair\n1 - Soma\n2 - Subtracao\n");
         printf("Sua escolha: ");
         scanf("%d", &i);
         if (i==0)
@@ -13,6 +13,12 @@ int main(){
             printf("n1 n2: ");
             scanf("%d %d", &n1, &n2);
             printf("%d + %d = %d\n", n1, n2, n1+n2);
+        }
+        if (i==2){
+            int n1, n2;
+            printf("n1 n2: ");
+            scanf("%d %d", &n1, &n2);
+            printf("%d - %d = %d\n", n1, n2, n1-n2);
         }
     } while (i!=0);
 }
